@@ -608,6 +608,12 @@
      "observation": "Secondary (TeslaNorth, relaying an X video by SpaceX CEO Elon Musk): SpaceX is connecting Colossus 2 to TVA's 500 kV transmission system for nearly 1 GW of additional power; no energization date given, not confirmed by TVA or MLGW.",
      "source_url": "https://teslanorth.com/2026/11/29/spacex-colossus-2-tva-power-connection",
      "quote": "SpaceX is connecting Colossus 2 to the Tennessee Valley Authority at 500,000 volts"
+    },
+    {
+     "date": "2026-11-30",
+     "observation": "Primary (TVA's official X account, corroborated by DCD and other trade press): TVA confirmed Colossus 2 is now connected to the TVA grid, confirming the CEO's 2026-11-29 claim. TVA gave no MW figure or load-ramp schedule; the 'nearly 1 GW' figure is the CEO's own claim. The site still also runs on-site turbines and Megapacks, so power stays hybrid. Levels and score unchanged.",
+     "source_url": "https://x.com/TVAnews/status/2127183212132925751",
+     "quote": "Colossus 2 is now connected to the TVA grid. Welcome aboard, @SpaceX!"
     }
    ],
    "delay_signals": [
@@ -636,7 +642,7 @@
      "quote": "was not (and is not) exempted from permitting requirements"
     }
    ],
-   "analyst_note": "This operator builds faster than anyone in the set, and the compute is largely in place. The risk is legal and in the power: delivery through 2026 depends on temporary turbines that are being litigated and must be retired by July 2027, while the permanent plant is behind schedule. After the initial periods end (January and March 2027), either side can terminate on 90 days' notice. 2026-11-17: the state permit board upheld the permanent 41-turbine plant's permit (6-1); a court appeal is still possible. Levels and score unchanged (DR-C). 2026-11-29: CEO said (via X, relayed by trade press) that a 500 kV TVA connection for ~1 GW is underway; no utility confirmation or energization date, so power stays hybrid. Levels and score unchanged (DR-C).",
+   "analyst_note": "This operator builds faster than anyone in the set, and the compute is largely in place. The risk is legal and in the power: delivery through 2026 depends on temporary turbines that are being litigated and must be retired by July 2027, while the permanent plant is behind schedule. After the initial periods end (January and March 2027), either side can terminate on 90 days' notice. 2026-11-17: the state permit board upheld the permanent 41-turbine plant's permit (6-1); a court appeal is still possible. Levels and score unchanged (DR-C). 2026-11-29: CEO said (via X, relayed by trade press) that a 500 kV TVA connection for ~1 GW is underway; no utility confirmation or energization date, so power stays hybrid. Levels and score unchanged (DR-C). 2026-11-30: TVA confirmed the grid connection (no MW or ramp schedule given). The site remains grid + on-site generation, so power stays hybrid. Levels and score unchanged (DR-C).",
    "levels": {
     "power": "hybrid",
     "build": "prior_phase_operating_next_under_construction",
